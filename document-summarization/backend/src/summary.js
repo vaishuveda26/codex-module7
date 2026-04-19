@@ -37,7 +37,7 @@ function summarizeDocument(input) {
   const targetSentenceCount = getTargetSentenceCount(sentences.length);
   const frequencyMap = buildFrequencyMap(words);
   const scoredSentences = scoreSentences(sentences, frequencyMap);
-  const selectedDraft = selectSentences(scoredSentences, targetSentenceCount + 1);
+  const selectedDraft = selectSentences(scoredSentences, targetSentenceCount);
   const draftSummary = joinSentences(selectedDraft);
   const needsAdjustment = selectedDraft.length > targetSentenceCount;
   const finalSentences = needsAdjustment

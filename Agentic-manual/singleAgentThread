@@ -1,0 +1,10 @@
+### Thread
+
+- `singleAgentThread`: receives raw input text, cleans and parses tasks, prioritizes and schedules tasks, reviews risks, applies clarifications, and returns the final task board.
+
+### Thread Contract
+
+- Input: raw to-do text from the learner.
+- Decision: choose priority and lane (`today`, `thisWeek`, `later`) for each task.
+- Output: one finalized task board with review notes.
+- Next handoff: none, this thread publishes the final answer.

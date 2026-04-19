@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Agent To-Do Workflow</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Agentic Manual</p>
+        <h1>Multi-Agent To-Do Workflow</h1>
+        <p>Specialist threads collaborate, then a coordinator publishes the final board.</p>
+      </header>
+
+      <section class="layout">
+        <section class="panel input-panel">
+          <div class="heading-row">
+            <h2>Raw Input</h2>
+            <button id="sample-btn" class="ghost" type="button">Load sample</button>
+          </div>
+          <textarea id="todo-input" rows="12"></textarea>
+          <div class="actions">
+            <button id="run-btn" class="primary" type="button">Run Multi-Agent Workflow</button>
+          </div>
+          <p id="error" class="error"></p>
+        </section>
+
+        <section class="panel">
+          <h2>Thread Lanes</h2>
+          <div id="threads" class="threads"></div>
+        </section>
+      </section>
+
+      <section class="panel board">
+        <h2>Final Prioritized Board</h2>
+        <div class="lanes">
+          <article class="lane"><h3>Today</h3><ul id="today-list"></ul></article>
+          <article class="lane"><h3>This Week</h3><ul id="week-list"></ul></article>
+          <article class="lane"><h3>Later</h3><ul id="later-list"></ul></article>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

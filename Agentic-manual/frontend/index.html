@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic To-Do Workflow Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Agentic Manual</p>
+        <h1>To-Do Workflow Studio</h1>
+        <p>Compare single-thread ownership with specialist handoff threads in one app.</p>
+        <div class="mode-switch" role="tablist" aria-label="Workflow mode">
+          <button id="single-tab" class="tab active" type="button">Single Agent</button>
+          <button id="multi-tab" class="tab" type="button">Multi Agent</button>
+        </div>
+      </header>
+
+      <section class="layout">
+        <section class="panel composer">
+          <div class="panel-head">
+            <h2>Raw To-Do Input</h2>
+            <p id="mode-caption">Mode: singleAgentThread end-to-end ownership</p>
+          </div>
+          <textarea id="todo-input" rows="10"></textarea>
+          <div class="actions">
+            <button id="sample-btn" class="ghost" type="button">Load sample</button>
+            <button id="run-btn" class="primary" type="button">Run workflow</button>
+          </div>
+          <p id="error" class="error"></p>
+        </section>
+
+        <section class="panel">
+          <h2>Workflow Threads</h2>
+          <div id="thread-grid" class="thread-grid"></div>
+        </section>
+      </section>
+
+      <section class="board">
+        <h2>Final prioritized board</h2>
+        <div class="lanes">
+          <article class="panel lane"><h3>Today</h3><ul id="today-list"></ul></article>
+          <article class="panel lane"><h3>This Week</h3><ul id="week-list"></ul></article>
+          <article class="panel lane"><h3>Later</h3><ul id="later-list"></ul></article>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
